@@ -8,8 +8,8 @@
   "sold_out": false
  },
  "https://shop.line.me/@mybabygirl.club/product/1008467468": {
-  "title": "Sold Out MBG black ฿930",
-  "sold_out": true
+  "title": "MBG black ฿930",
+  "sold_out": false
  },
  "https://shop.line.me/@mybabygirl.club/product/1008467428": {
   "title": "Sold Out Wassup black ฿850",
@@ -46,5 +46,9 @@
  "https://shop.line.me/@mybabygirl.club/product/1008495894": {
   "title": "MBG baby blue ฿930",
   "sold_out": false
+ },
+ "https://shop.line.me/@mybabygirl.club/product/1008524986": {
+  "title": "Sold Out Nylon set ฿2,190",
+  "sold_out": true
  }
 }
