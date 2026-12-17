@@ -103,26 +103,6 @@
     "price": "฿ 1,190.00",
     "sizes": []
   },
-  "https://www.keepsilentshhh.com/product/dusk-ripstop-shorts/11001016537000422": {
-    "name": "DUSK RIPSTOP SHORTS",
-    "url": "https://www.keepsilentshhh.com/product/dusk-ripstop-shorts/11001016537000422",
-    "price": "฿ 1,090.00",
-    "sizes": [
-      "L",
-      "M",
-      "S"
-    ]
-  },
-  "https://www.keepsilentshhh.com/product/forest-ripstop-shorts/11001016537000418": {
-    "name": "FOREST RIPSTOP SHORTS",
-    "url": "https://www.keepsilentshhh.com/product/forest-ripstop-shorts/11001016537000418",
-    "price": "฿ 1,090.00",
-    "sizes": [
-      "L",
-      "M",
-      "S"
-    ]
-  },
   "https://www.keepsilentshhh.com/product/party-leftovers-tee/11001016537000358": {
     "name": "PARTY LEFTOVERS TEE",
     "url": "https://www.keepsilentshhh.com/product/party-leftovers-tee/11001016537000358",
@@ -445,6 +425,18 @@
     "name": "HOME TEAM BLANKET",
     "url": "https://www.keepsilentshhh.com/product/home-team-blanket/11001016537000588",
     "price": "฿ 1,290.00",
+    "sizes": []
+  },
+  "https://www.keepsilentshhh.com/product/original-blanket/11001016537000587": {
+    "name": "ORIGINAL BLANKET",
+    "url": "https://www.keepsilentshhh.com/product/original-blanket/11001016537000587",
+    "price": "฿ 1,290.00",
+    "sizes": []
+  },
+  "https://www.keepsilentshhh.com/product/clubhouse-socks/11001016537000584": {
+    "name": "CLUBHOUSE SOCKS",
+    "url": "https://www.keepsilentshhh.com/product/clubhouse-socks/11001016537000584",
+    "price": "฿ 390.00",
     "sizes": []
   }
 }
