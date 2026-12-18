@@ -145,12 +145,6 @@
     "price": "฿ 1,290.00",
     "sizes": []
   },
-  "https://www.keepsilentshhh.com/product/night-scarf/11001016537000477": {
-    "name": "NIGHT SCARF",
-    "url": "https://www.keepsilentshhh.com/product/night-scarf/11001016537000477",
-    "price": "฿ 1,290.00",
-    "sizes": []
-  },
   "https://www.keepsilentshhh.com/product/own-rule-ringer-tee/11001016537000473": {
     "name": "OWN RULE RINGER TEE",
     "url": "https://www.keepsilentshhh.com/product/own-rule-ringer-tee/11001016537000473",
@@ -438,5 +432,15 @@
     "url": "https://www.keepsilentshhh.com/product/clubhouse-socks/11001016537000584",
     "price": "฿ 390.00",
     "sizes": []
+  },
+  "https://www.keepsilentshhh.com/product/ks-recreation-club-tee/11001016537000578": {
+    "name": "KS RECREATION CLUB TEE",
+    "url": "https://www.keepsilentshhh.com/product/ks-recreation-club-tee/11001016537000578",
+    "price": "฿ 1,290.00",
+    "sizes": [
+      "L",
+      "M",
+      "S"
+    ]
   }
 }
