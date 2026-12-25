@@ -373,6 +373,15 @@
     "price": "฿ 1,150.00",
     "sizes": []
   },
+  "https://www.keepsilentshhh.com/product/midnight-voyage-set/11001016537000701": {
+    "name": "MIDNIGHT VOYAGE SET",
+    "url": "https://www.keepsilentshhh.com/product/midnight-voyage-set/11001016537000701",
+    "price": "฿ 2,690.00",
+    "sizes": [
+      "M",
+      "S"
+    ]
+  },
   "https://www.keepsilentshhh.com/product/keep-cruise-tee/11001016537000612": {
     "name": "KEEP CRUISE TEE",
     "url": "https://www.keepsilentshhh.com/product/keep-cruise-tee/11001016537000612",
@@ -605,12 +614,6 @@
     "name": "BOX SET A",
     "url": "https://www.keepsilentshhh.com/product/box-set-a/11001016537000602",
     "price": "฿ 15,220.00\n฿ 30,440.00\n50%",
-    "sizes": []
-  },
-  "https://www.keepsilentshhh.com/product/it-kid/11001016537000598": {
-    "name": "IT KID",
-    "url": "https://www.keepsilentshhh.com/product/it-kid/11001016537000598",
-    "price": "฿ 4,270.00",
     "sizes": []
   }
 }
