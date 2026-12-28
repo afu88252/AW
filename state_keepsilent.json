@@ -5,6 +5,12 @@
     "price": "฿ 3,380.00",
     "sizes": []
   },
+  "https://www.keepsilentshhh.com/product/sailors-day-set/11001016537000686": {
+    "name": "SAILOR'S DAY SET",
+    "url": "https://www.keepsilentshhh.com/product/sailors-day-set/11001016537000686",
+    "price": "฿ 4,660.00",
+    "sizes": []
+  },
   "https://www.keepsilentshhh.com/product/cruise-club-set/11001016537000696": {
     "name": "CRUISE CLUB SET",
     "url": "https://www.keepsilentshhh.com/product/cruise-club-set/11001016537000696",
@@ -124,16 +130,6 @@
     "name": "DEEP SEA TOP",
     "url": "https://www.keepsilentshhh.com/product/deep-sea-top/11001016537000637",
     "price": "฿ 1,290.00",
-    "sizes": [
-      "L",
-      "M",
-      "S"
-    ]
-  },
-  "https://www.keepsilentshhh.com/product/sea-breeze-longsleeve-t-shirt/11001016537000632": {
-    "name": "SEA BREEZE LONGSLEEVE T-SHIRT",
-    "url": "https://www.keepsilentshhh.com/product/sea-breeze-longsleeve-t-shirt/11001016537000632",
-    "price": "฿ 1,690.00",
     "sizes": [
       "L",
       "M",
@@ -536,12 +532,6 @@
     "price": "฿ 1,150.00",
     "sizes": []
   },
-  "https://www.keepsilentshhh.com/product/sailors-day-set/11001016537000686": {
-    "name": "SAILOR'S DAY SET",
-    "url": "https://www.keepsilentshhh.com/product/sailors-day-set/11001016537000686",
-    "price": "฿ 4,660.00",
-    "sizes": []
-  },
   "https://www.keepsilentshhh.com/product/treasure-pouch-set/11001016537000683": {
     "name": "TREASURE POUCH SET",
     "url": "https://www.keepsilentshhh.com/product/treasure-pouch-set/11001016537000683",
@@ -586,6 +576,16 @@
     "price": "฿ 390.00",
     "sizes": [
       "23"
+    ]
+  },
+  "https://www.keepsilentshhh.com/product/sea-breeze-longsleeve-t-shirt/11001016537000632": {
+    "name": "SEA BREEZE LONGSLEEVE T-SHIRT",
+    "url": "https://www.keepsilentshhh.com/product/sea-breeze-longsleeve-t-shirt/11001016537000632",
+    "price": "฿ 1,690.00",
+    "sizes": [
+      "L",
+      "M",
+      "S"
     ]
   },
   "https://www.keepsilentshhh.com/product/night-sailor-longsleeve-t-shirt/11001016537000627": {
