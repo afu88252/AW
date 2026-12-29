@@ -272,12 +272,6 @@
       "S"
     ]
   },
-  "https://www.keepsilentshhh.com/product/1127-key/11001016537000280": {
-    "name": "1127 KEY",
-    "url": "https://www.keepsilentshhh.com/product/1127-key/11001016537000280",
-    "price": "฿ 990.00",
-    "sizes": []
-  },
   "https://www.keepsilentshhh.com/product/27-tee/11001016537000354": {
     "name": "27 TEE",
     "url": "https://www.keepsilentshhh.com/product/27-tee/11001016537000354",
@@ -614,6 +608,12 @@
     "name": "BOX SET A",
     "url": "https://www.keepsilentshhh.com/product/box-set-a/11001016537000602",
     "price": "฿ 15,220.00\n฿ 30,440.00\n50%",
+    "sizes": []
+  },
+  "https://www.keepsilentshhh.com/product/it-kid/11001016537000598": {
+    "name": "IT KID",
+    "url": "https://www.keepsilentshhh.com/product/it-kid/11001016537000598",
+    "price": "฿ 4,270.00",
     "sizes": []
   }
 }
